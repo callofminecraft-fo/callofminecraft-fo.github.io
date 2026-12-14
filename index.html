@@ -57,6 +57,31 @@ details h3{color:#e6e4b9;font-size:1.05rem;margin:18px 0 6px}
 .smart b{font-size:19px;font-weight:600;display:block;margin-bottom:8px} .smart u{color:#fff}
 .smart .row{display:flex;justify-content:flex-end;gap:8px;margin-top:14px}
 .smart span{border:1px solid #fff;padding:4px 18px} .smart .hit{outline:3px solid #ffc45f;outline-offset:2px}
+
+/* Translucent blue boards. Download controls and the Windows guide graphic retain their own styling. */
+main {
+  --board-edge: #648db69e;
+  --board-accent: #80b8f2;
+  --board-shadow: #0a1728b8;
+  --board-fill: linear-gradient(125deg,#20446cdb,#10243ad4 75%);
+}
+header.tactical-board { background-color:#152e4cce; }
+main > p, main > p.warn {
+  background:var(--board-fill);
+  border-color:var(--board-edge);
+  border-left-color:var(--board-accent);
+}
+.install-panel, details {
+  background:var(--board-fill);
+  border-color:var(--board-edge);
+  border-top-color:var(--board-accent);
+  box-shadow:0 6px var(--board-shadow);
+}
+.install-panel .note { background:#173854ad; border-left-color:var(--board-accent); }
+.install-panel h2 { border-bottom-color:var(--board-edge); }
+.install-panel :is(h2,summary,h3) { color:#dcecff; }
+.install-panel ol li::marker { color:#add6ff; }
+.install-panel code { background:#21456bbf; }
 </style></head><body>
 <img class="page-battlefield" src="warfare-background-dec14.png" alt="" aria-hidden="true" fetchpriority="high" width="1672" height="941">
 <main>
